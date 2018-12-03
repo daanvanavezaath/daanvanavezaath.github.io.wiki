@@ -1,5 +1,3 @@
-Doelgroeponderzoek
-
 Wie zijn ze?
 
 Kinderen tussen de 10 en 12 die in groep 7 en 8 zitten.
@@ -19,11 +17,9 @@ In welke mate hebben ze een mobiele telefoon?
 Ze hebben eigenlijk allemaal een telefoon. Het zijn wel vaak de oude telefoons van de ouders die doorgegeven worden aan het kind. Echter hebben ze vaak wel nog voldoende specificaties voor het spelen van games, het downloaden van apps en het bijhouden van sociale media.
 
 Unboxing kan in ons spel aan bod komen door een beloningssysteem met een verrassingen te implementeren.
-Leeractiviteiten
-
 Wat voor onderwerpen kent onze doelgroep?
 
-•	Rekenen (breuken, procenten, optellen, aftrekken, vermenigvuldigen en delen): Score, XP.
+•	Rekenen (breuken, procenten, optellen, aftrekken, vermenigvuldigen en delen): Score, XP
 
 •	Taal (woordkennis, zinsontleding en begrijpend lezen en werkwoorden)
 
