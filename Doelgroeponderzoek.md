@@ -1,9 +1,11 @@
 Doelgroeponderzoek
 
 Wie zijn ze?
+
 Kinderen tussen de 10 en 12 die in groep 7 en 8 zitten.
 Welke games vinden ze leuk?
 Games zoals FIFA, Fortnite, Minecraft, Agar.io, ROBLOX en Pokémon Go! vallen in de smaak. Buitenom deze games zijn het vooral de simpele, strategische spelletjes die in de smaak vallen bij onze doelgroep.
+
 Waar kijken ze naar?
 Onze doelgroep is erg actief op Youtube. Zij kijken op Youtube vooral naar video’s van bekende Nederlandse Youtubers (denk aan Enzoknol, Gio, StukTV, en op gamegebied onder andere Gamemeneer). Muziekvideo’s en video’s over bovenstaande spellen zijn ook populair.
 Welke sociale media gebruiken ze?
