@@ -1,1 +1,2 @@
-![](https://files.slack.com/files-pri/TCB9V8PE0-FETSRT0KU/20181213_171545.jpg)
+[[20181213_171654.jpg|User Interface]]
+[[20181213_171545.jpg|Paper Prototype]]
