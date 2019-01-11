@@ -1,16 +1,17 @@
-# Beschrijving questionHandler.ts
+In deze klasse worden de vragen opgeslagen van landen.
 
-***
+## Variabelen
+In de variabelen wordt bijgehouden welke vragen correct zijn beantwoord. Daarnaast wordt onder andere ook bijgehouden bij welke vraag de speler nu is.
 
-## Doel
-questionHandler.ts bevat de klasse questionHandler. Deze klasse is verantwoordelijk voor het inladen van de goede vragen voor ieder land door middel van arrays, het aanpassen en resetten van de questionCounter (dit is een counter die bijhoudt bij welke vraag de speler is) en het aanpassen van de question-variabelen zodat kan worden bijgehouden welke vragen wel of niet goed beantwoord zijn. 
-
-***
+## Constructor
+Aan `countryController` wordt 'gevraagd' in welk land de speler is. Op basis daarvan worden de correcte vragen en hints gekozen, die ook in de contructor zitten.
 
 ## Functies
-### increaseQuestionCounter 
-Deze functie telt 1 bij de questionCounter wanneer deze wordt uitgevoerd.
-### resetQuestionCounter
-Deze functie zet de questionCounter terug naar 0. Dit is bijvoorbeeld wanneer een level is gehaald en het volgende level weer met de eerste vraag moet beginnen.
-### setQuestionBooleans
-Deze functie zet de question-variabelen om wanneer er een vraag goed is beantwoord.
+### `increaseQuestionCounter()` (public)
+Verhoogd de waarde van variabele `questionCounter` wanneer de functie aangeroepen wordt.
+
+### `resetQuestionCounter()` (public)
+Zet de waarde van `questionCounter` op `0`.
+
+### `setQuestionBooleans()` (public)
+Op basis van de `questionCounter`, worden de variabelen `question0`, `question1` en `question2` op `true` of `false` gezet.
