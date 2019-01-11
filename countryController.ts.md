@@ -1,12 +1,13 @@
-### Beschrijving countryController.ts
+Door middel van dit bestand wordt het land uit de URL gehaald.
 
-*** 
+## Variabelen
+De enige variabele is `country`. Hierin wordt de ontcijferde naam opgeslagen.
 
-## Doel
-countryController bevat de klasse countryController. Deze klasse is verantwoordelijk voor de aansturing van de game op basis van een bepaald land. 
-
-***
+## Contructor
+De constructor is leeg.
 
 ## Functies
-### getCountry
-Deze functie haalt de gehashte landnaam uit de URL wanneer deze is meegestuurd. Wanneer er geen land met de URL is meegegeven, geeft deze een foutmelding. De gehashte landnaam wordt terug omgezet naar leesbare taal en deze wordt vervolgens meegegeven aan een variabele die vervolgens wordt uitgelezen in Game.ts om daar de rest aan te sturen.
+### `getCountry()` (public)
+Door middel van deze functie wordt een waarde gezet voor de variabele `country`.
+
+Wanneer er geen waarde uit de `switch` kan worden gehaald, wordt de speler daarop gewezen en na 50 milliseconden wordt de speler doorverwezen naar de kaart van Europa (`index.html`).
