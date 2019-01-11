@@ -1,14 +1,17 @@
-# Beschrijving keyHandler.ts
+In `keyHandler.ts` wordt bijgehouden wat er op het toetsenbord wordt ingedrukt.
 
-***
+## Variabelen
+Variabele `keyPressed` wordt gebruikt om de ingedrukte toets in op te slaan.
 
-## Doel
-keyHandler.ts bevat de klasse keyHandler. Deze klasse is verantwoordelijk voor alle aansturing met het toetsenbord binnen de game. 
-
-***
+## Constructor
+De constructor is leeg.
 
 ## Functies
-### runKeyHandler
-De runKeyHandler zorgt ervoor dat de keyboard-events worden herkend. 
-### keyPressHandler
-De keyPressHandler zorgt ervoor dat de toets die wordt ingedrukt op het toetsenbord word herkend en wordt meegegeven aan de variabele keyPressed zodat er in Game.ts kan worden gecontroleerd of het ingetoetste antwoord goed is.
+### `runKeyHandler()` (public)
+Voegt een `eventListener` toe aan `window`. Bij het indrukken van een toets, wordt de functie `keyPressedHandler()` uitgevoerd en wordt variabele `keyPressed` op `null` gezet.
+
+### `keyPressHandler()` (public)
+Door middel van meerdere `if`-blokken wordt aan een toetsindruk de bijbehorende waarde gegeven aan `keyPressed`.
+
+### `resetKeys()` (public)
+Zet de waarde van `keyPressed` op `null`.
