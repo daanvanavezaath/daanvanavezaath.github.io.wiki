@@ -45,10 +45,10 @@ Wanneer het totaalaantal beantwoorde vragen meer dan twee is, wordt het spel afg
 Mocht het aantal kruizen drie/levens nul zijn, wordt het spel ook beëindigd, maar wordt het land niet aan de cookie toegevoegd.
 
 ### `levelScreen()` (public)
-Door het aanroepen van deze functie, worden de functies `canvas.Clear()` [Canvas.ts](Canvas.ts), `writeLevelAssets()`, `drawSouvenirs()`, `gameScreen()`, `showQuestion()`, `keyHandler.runKeyHandler()` [keyHandler.ts](keyHandler.ts), `showAnswers()`, `canvas.writeNameToRectangle()`, `canvas.writeCountryToRectangle()` en `life_handler.draw_lifes()` [LifeHandler.ts](LifeHandler.ts) uitgevoerd.
+Door het aanroepen van deze functie, worden de functies `canvas.Clear()` ([Canvas.ts](Canvas.ts)), `writeLevelAssets()`, `drawSouvenirs()`, `gameScreen()`, `showQuestion()`, `keyHandler.runKeyHandler()` ([keyHandler.ts](keyHandler.ts)), `showAnswers()`, `canvas.writeNameToRectangle()`, `canvas.writeCountryToRectangle()` en `life_handler.draw_lifes()` ([LifeHandler.ts](LifeHandler.ts)) uitgevoerd.
 
 ### `playedOutScreen()` (public)
-Door het aanroepen van deze functie, worden de functies `canvas.Clear()` [Canvas.ts](Canvas.ts), `gameScreen()`, `writeLevelAssets()`, `drawSouvenirs()`, `canvas.writeImageFromFileToCanvas()`, `canvas.writeTextToCanvas()` en `life_handler.draw_lifes()` [LifeHandler.ts](LifeHandler.ts) uitgevoerd.
+Door het aanroepen van deze functie, worden de functies `canvas.Clear()` ([Canvas.ts](Canvas.ts)), `gameScreen()`, `writeLevelAssets()`, `drawSouvenirs()`, `canvas.writeImageFromFileToCanvas()`, `canvas.writeTextToCanvas()` en `life_handler.draw_lifes()` ([LifeHandler.ts](LifeHandler.ts)) uitgevoerd.
 
 Verder wordt het geluid afgespeeld dat aangeeft dat het level behaald is en de achtergrondmuziek gestopt.
 
