@@ -1,17 +1,37 @@
-# Beschrijving Canvas.ts
+In deze klasse staat functionaliteit om het spel te tonen.
 
-***
-## Doel
-Canvas.ts bevat de klasse Canvas. Deze klasse is verantwoordelijk voor alle activiteiten die te maken hebben met het game canvas van ikReis. 
+## Variabelen
+De variabelen `canvas` en `ctx` worden beide als _readonly_ gedefinieerd, met hun type erachter.
 
-***
+## Constructor
+Wanneer de klasse wordt aangeroepen, moet in de klasseaanroep het canvaselement worden gespecificeerd, bijvoorbeeld met `document.getElementById("canvas")`.
+
+Verder worden algemene canvaseigenschappen hier ook gedefinieerd.
 
 ## Functies
-### writeImageFromFileToCanvas
-Deze functie zorgt ervoor dat er een afbeelding naar het game canvas kan worden geschreven. 
-### drawRectangleToCanvas
-Deze functie zorgt ervoor dat er een vierkant naar het canvas kan worden geschreven. 
-### hideVideo
-Deze functie zorgt ervoor dat de video op het canvas ook weer kan worden gesloten. De video is dan onzichtbaar.
-### writeCloseButtonToCanvas
-Deze functie schrijft de beschrijving over het sluiten van de video naar het game canvas.
+### `Clear()` (public)
+Hiermee wordt het canvas gewist.
+
+### `writeTextToCanvas(params)` (public)
+Hiermee wordt text geschreven naar het canvas.
+
+### `getWidth()` (public)
+Retourneert de breedte van het canvas.
+
+### `getHeight()` (public)
+Retourneert de hoogte van het canvas.
+
+### `writeImageFromFileToCanvas(params)` (public)
+Tekent een afbeelding op het canvas wanneer deze geladen is.
+
+### `drawRectangleToCanvas(params)` (public)
+Tekent een rechthoek op het canvas.
+
+### `writeNameToRectangle(params)` (public)
+Schrijft de naam van het spel en de waarde uit de cookie `name` naar de rechthoek.
+
+### `writeCountryToRectangle(params)` (public)
+Schrijft de naam van het land naar de rechthoek. Tekst hiervoor wordt pas ingevuld in `Game.ts`.
+
+### `writeCloseButtonToCanvas()` (public)
+Schrijft de tekst om het hint- en videoscherm te sluiten naar het canvas.
