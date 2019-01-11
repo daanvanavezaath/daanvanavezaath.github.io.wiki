@@ -15,3 +15,8 @@
 * [[countryController.ts]]
 * [[keyHandler.ts]]
 * [[questionHandler.ts]]
+
+'''Overige'''
+* [[CSS]]
+* [[HTML-pagina's]]
+* [[JavaScript-bestanden]]
