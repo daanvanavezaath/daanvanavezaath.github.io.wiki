@@ -1,3 +1,11 @@
+'''Onderzoek'''
+* [[Doelgroeponderzoek]]
+* [[Ideeën]]
+* [[Leeractiviteiten]]
+* [[Schetsen & Ontwerpen]]
+* [[Speldefinitie]]
+
+'''TypeScript'''
 * [[AskName.ts]]
 * [[Canvas.ts]]
 * [[ClearCookies.ts]]
